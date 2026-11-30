@@ -8,10 +8,10 @@ versao: ""
 tipo_documento: "Base de dados / lista"
 status_biblioteca: "Ativo na biblioteca"
 url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmmWiBmMMD43m5VtZq54nKlmj0ZtythsA1qCpegwx-iRptx2HEsG0T3cQlG1r2AIiKxBWnaurJZQ9Q/pubhtml"
-sha256: "2fe7ca0b15ead9ddb1947afc41248c31a36499a78df1e673a0d3cd2dda01c2a8"
+sha256: "930e8901c3407a750d579ddf1eb8a626cba059315bfe3890463873121fb6848e"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-23T21:31:32Z"
+baixado_em: "2026-11-30T22:43:33Z"
 fonte: "Riot Games – Biblioteca de Operações Competitivas (competitiveops.riotgames.com)"
 ---
 ## Aba: AMERICAS
@@ -60,9 +60,9 @@ Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__CN.csv` — 9
 
 ## Aba: EMEA
 
-Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__EMEA.csv` — 80 linhas
+Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__EMEA.csv` — 54 linhas
 
-| Last Update:   | 2026-11-20 14:40:10.705000   | Unnamed: 2                 | Unnamed: 3   | Unnamed: 4       | Unnamed: 5        | Unnamed: 6                 | Unnamed: 7      | Unnamed: 8       | Unnamed: 9   | Unnamed: 10                       |
+| Last Update:   | 2026-11-30 16:05:08.574000   | Unnamed: 2                 | Unnamed: 3   | Unnamed: 4       | Unnamed: 5        | Unnamed: 6                 | Unnamed: 7      | Unnamed: 8       | Unnamed: 9   | Unnamed: 10                       |
 |:---------------|:-----------------------------|:---------------------------|:-------------|:-----------------|:------------------|:---------------------------|:----------------|:-----------------|:-------------|:----------------------------------|
 | League         | Team                         | Official Tournament Handle | Role         | Legal First Name | Legal Family Name | End Date (Month Day, Year) | Resident Status | Roster Status    | Team Tag     | Team Contact Information          |
 | EMEA           | BBL ESPORTS                  | Rosé                       | PLAYER       | Eren             | Erzan             | 2027                       | Resident        | Active           | BBL          | Arda Bayram <arda@bbl.co>         |
@@ -71,14 +71,14 @@ Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__EMEA.csv` —
 | EMEA           | BBL ESPORTS                  | Lar0k                      | PLAYER       | Yusuf Kaan       | Kanber            | 2027                       | Resident        | Active           | BBL          | nan                               |
 | EMEA           | BBL ESPORTS                  | Loita                      | PLAYER       | Utku             | Kart              | 2027                       | Resident        | Active           | BBL          | nan                               |
 | EMEA           | BBL ESPORTS                  | KEY                        | HEAD COACH   | Mert             | Çelebi            | 2027                       | /               | Staff            | BBL          | nan                               |
-| EMEA           | FNATIC                       | Alfajer                    | PLAYER       | Emir Ali         | Beder             | 2026                       | Resident        | Active           | FNC          | Colin Johnson <colin@fnatic.com > |
+| EMEA           | FNATIC                       | Cloud                      | PLAYER       | Kirill           | Nekhozhin         | 2028                       | Resident        | Active           | FNC          | Colin Johnson <colin@fnatic.com > |
 | EMEA           | FNATIC                       | Kaajak                     | PLAYER       | Kajetan          | Haremski          | 2028                       | Resident        | Active           | FNC          | nan                               |
-| EMEA           | FNATIC                       | Boaster                    | PLAYER       | Jake             | Howlett           | 2026                       | Resident        | Active           | FNC          | nan                               |
-| EMEA           | FNATIC                       | crashies                   | PLAYER       | Austin           | Roberts           | 2026                       | Non-Resident    | Active           | FNC          | nan                               |
-| EMEA           | FNATIC                       | Cloud                      | PLAYER       | Kirill           | Nekhozhin         | 2028                       | Resident        | Active           | FNC          | nan                               |
-| EMEA           | FNATIC                       | Veqaj                      | PLAYER       | Sylvain          | Pattyn            | 2026                       | Resident        | Reserve          | FNC          | nan                               |
-| EMEA           | FNATIC                       | Engh                       | HEAD COACH   | Andrey           | Sholokov          | 2026                       | /               | Staff            | FNC          | nan                               |
-| EMEA           | FUT ESPORTS                  | yetujey                    | PLAYER       | Eray             | Budak             | 2026                       | Resident        | Active           | FUT          | Baki Kadıoğlu <baki@futbolist.co> |
+| EMEA           | FNATIC                       | nan                        | nan          | nan              | nan               | nan                        | nan             | nan              | nan          | nan                               |
+| EMEA           | FNATIC                       | nan                        | nan          | nan              | nan               | nan                        | nan             | nan              | nan          | nan                               |
+| EMEA           | FNATIC                       | nan                        | nan          | nan              | nan               | nan                        | nan             | nan              | nan          | nan                               |
+| EMEA           | FNATIC                       | nan                        | nan          | nan              | nan               | nan                        | nan             | nan              | nan          | nan                               |
+| EMEA           | FNATIC                       | nan                        | HEAD COACH   | nan              | nan               | nan                        | /               | Staff            | FNC          | nan                               |
+| EMEA           | FUT ESPORTS                  | nan                        | nan          | nan              | nan               | nan                        | nan             | nan              | nan          | Baki Kadıoğlu <baki@futbolist.co> |
 
 ## Aba: PACIFIC
 

@@ -8,10 +8,10 @@ versao: "24.3"
 tipo_documento: "Regulamento de competição"
 status_biblioteca: "Arquivado"
 url: "https://docs.google.com/document/d/e/2PACX-1vSDwp8yL8MvAvRZyuCrUwkOdpr3LLN0Z_Pp_Jo1EWF1qzVeyUwiDERWhz11C_Uc2VHPjLa0ZxNGcJuI/pub"
-sha256: "4f668a090b3226aa9a2555727dce567ffef40f5c6bf4c2e1cf52f5d65c86e431"
+sha256: "e09807dc255c6f39e0e639c43e746d3e91787aa9f2a307af5767f458a2c69b7b"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-23T21:31:45Z"
+baixado_em: "2026-11-30T22:43:46Z"
 fonte: "Riot Games – Biblioteca de Operações Competitivas (competitiveops.riotgames.com)"
 ---
 2024 NACL Rule Set (v24.2)

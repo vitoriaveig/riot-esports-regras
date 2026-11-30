@@ -8,10 +8,10 @@ versao: ""
 tipo_documento: "Índice de penalidades"
 status_biblioteca: "Arquivado"
 url: "https://docs.google.com/document/u/1/d/e/2PACX-1vTN5EBe13OZ_coEDNWy-2uMNuVlbKLTtANdbUgNpAWdbMkCeiuEH9mg3_czKjDg4C1-j0l5d0yQkqoB/pub"
-sha256: "40cee4c65dbd1c26326ca67fa06cd2d737f78ac882af1cf0549c4f68a43167db"
+sha256: "f2185227846dff404441287e765f61c3a898dc8ae2a35441a37c69187b71c0e9"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-23T21:31:43Z"
+baixado_em: "2026-11-30T22:43:44Z"
 fonte: "Riot Games – Biblioteca de Operações Competitivas (competitiveops.riotgames.com)"
 ---
 2024 NACL Penalty Index (24.1)
