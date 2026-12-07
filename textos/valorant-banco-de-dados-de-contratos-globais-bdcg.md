@@ -8,17 +8,17 @@ versao: ""
 tipo_documento: "Base de dados / lista"
 status_biblioteca: "Ativo na biblioteca"
 url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmmWiBmMMD43m5VtZq54nKlmj0ZtythsA1qCpegwx-iRptx2HEsG0T3cQlG1r2AIiKxBWnaurJZQ9Q/pubhtml"
-sha256: "930e8901c3407a750d579ddf1eb8a626cba059315bfe3890463873121fb6848e"
+sha256: "8515854a298d3e2a795f4b3d8988d4d12e1d8dd7290ed32dd0578f9821538ece"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-30T22:43:33Z"
+baixado_em: "2026-12-07T22:59:54Z"
 fonte: "Riot Games – Biblioteca de Operações Competitivas (competitiveops.riotgames.com)"
 ---
 ## Aba: AMERICAS
 
 Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__AMERICAS.csv` — 50 linhas
 
-| Last Update:   | 2026-11-19 23:33:18.549000   | Unnamed: 2                 | Unnamed: 3   | Unnamed: 4       | Unnamed: 5        | Unnamed: 6                 | Unnamed: 7      | Unnamed: 8    | Unnamed: 9   | Unnamed: 10                            |
+| Last Update:   | 2026-12-05 09:24:13.893000   | Unnamed: 2                 | Unnamed: 3   | Unnamed: 4       | Unnamed: 5        | Unnamed: 6                 | Unnamed: 7      | Unnamed: 8    | Unnamed: 9   | Unnamed: 10                            |
 |:---------------|:-----------------------------|:---------------------------|:-------------|:-----------------|:------------------|:---------------------------|:----------------|:--------------|:-------------|:---------------------------------------|
 | League         | Team                         | Official Tournament Handle | Role         | Legal First Name | Legal Family Name | End Date (Month Day, Year) | Resident Status | Roster Status | Team Tag     | Team Contact Information               |
 | AMERICAS       | 100 THIEVES                  | Timotino                   | PLAYER       | TIMOTHÉE         | LAVIGNE DUPONT    | 2027                       | Resident        | Active        | 100T         | Sean Gares <sgares@100thieves.com>     |
@@ -26,13 +26,13 @@ Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__AMERICAS.csv`
 | AMERICAS       | 100 THIEVES                  | bang                       | PLAYER       | SEAN             | BEZERRA           | 2027                       | Resident        | Active        | 100T         | Sean Gares <sgares@100thieves.com>     |
 | AMERICAS       | 100 THIEVES                  | Cryo                       | PLAYER       | MATTHEW          | PANGANIBAN        | 2027                       | Resident        | Active        | 100T         | Sean Gares <sgares@100thieves.com>     |
 | AMERICAS       | 100 THIEVES                  | Asuna                      | PLAYER       | PETER            | MAZURYK           | 2028                       | Resident        | Active        | 100T         | Sean Gares <sgares@100thieves.com>     |
-| AMERICAS       | 100 THIEVES                  | Nbs                        | HEAD COACH   | LAURYNAS         | KISIELIUS         | 2027                       | Non-Resident    | Active        | 100T         | Sean Gares <sgares@100thieves.com>     |
+| AMERICAS       | 100 THIEVES                  | Nbs                        | HEAD COACH   | LAURYNAS         | KISIELIUS         | 2027                       | Non-Resident    | Staff         | 100T         | Sean Gares <sgares@100thieves.com>     |
 | AMERICAS       | G2                           | trent                      | PLAYER       | TRENT            | CAIRNS            | 2028                       | Resident        | Active        | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
 | AMERICAS       | G2                           | leaf                       | PLAYER       | NATHAN           | ORF               | 2028                       | Resident        | Active        | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
 | AMERICAS       | G2                           | Hyunmin                    | PLAYER       | HYUNMIN          | SONG              | 2028                       | Resident        | Active        | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
 | AMERICAS       | G2                           | kiNgg                      | PLAYER       | FRANCISCO        | ARAVENA           | 2028                       | Non-Resident    | Active        | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
 | AMERICAS       | G2                           | Sato                       | PLAYER       | EDUARDO KENZO    | NAGAHAMA SATO     | 2028                       | Non-Resident    | Active        | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
-| AMERICAS       | G2                           | JoshRT                     | HEAD COACH   | JOSHUA           | LEE               | 2028                       | Resident        | Active        | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
+| AMERICAS       | G2                           | JoshRT                     | HEAD COACH   | JOSHUA           | LEE               | 2028                       | Resident        | Staff         | G2           | Ambrose Lai <ambrose.lai@g2esports.com |
 | AMERICAS       | KRÜ VISA                     | Less                       | PLAYER       | FELIPE           | DE LOYOLA BASSO   | 2027                       | Resident        | Reserve       | KRU          | Matias Portela <matias@kruesports.com> |
 | AMERICAS       | KRÜ VISA                     | nan                        | nan          | nan              | nan               | nan                        | nan             | nan           | KRU          | Matias Portela <matias@kruesports.com> |
 
@@ -62,7 +62,7 @@ Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__CN.csv` — 9
 
 Arquivo: `dados/valorant-banco-de-dados-de-contratos-globais-bdcg__EMEA.csv` — 54 linhas
 
-| Last Update:   | 2026-11-30 16:05:08.574000   | Unnamed: 2                 | Unnamed: 3   | Unnamed: 4       | Unnamed: 5        | Unnamed: 6                 | Unnamed: 7      | Unnamed: 8       | Unnamed: 9   | Unnamed: 10                       |
+| Last Update:   | 2026-12-07 14:58:05.504000   | Unnamed: 2                 | Unnamed: 3   | Unnamed: 4       | Unnamed: 5        | Unnamed: 6                 | Unnamed: 7      | Unnamed: 8       | Unnamed: 9   | Unnamed: 10                       |
 |:---------------|:-----------------------------|:---------------------------|:-------------|:-----------------|:------------------|:---------------------------|:----------------|:-----------------|:-------------|:----------------------------------|
 | League         | Team                         | Official Tournament Handle | Role         | Legal First Name | Legal Family Name | End Date (Month Day, Year) | Resident Status | Roster Status    | Team Tag     | Team Contact Information          |
 | EMEA           | BBL ESPORTS                  | Rosé                       | PLAYER       | Eren             | Erzan             | 2027                       | Resident        | Active           | BBL          | Arda Bayram <arda@bbl.co>         |
