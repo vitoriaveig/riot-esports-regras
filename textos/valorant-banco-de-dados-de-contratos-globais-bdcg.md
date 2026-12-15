@@ -8,10 +8,10 @@ versao: ""
 tipo_documento: "Base de dados / lista"
 status_biblioteca: "Ativo na biblioteca"
 url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmmWiBmMMD43m5VtZq54nKlmj0ZtythsA1qCpegwx-iRptx2HEsG0T3cQlG1r2AIiKxBWnaurJZQ9Q/pubhtml"
-sha256: "8515854a298d3e2a795f4b3d8988d4d12e1d8dd7290ed32dd0578f9821538ece"
+sha256: "9cbfdf5c8835295a9bced62c23665097d7ae91252f6402611c256e023f1176f2"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-12-07T22:59:54Z"
+baixado_em: "2026-12-15T06:47:21Z"
 fonte: "Riot Games – Biblioteca de Operações Competitivas (competitiveops.riotgames.com)"
 ---
 ## Aba: AMERICAS
